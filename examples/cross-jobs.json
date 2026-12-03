@@ -1,0 +1,8 @@
+[
+  {"service": "丙", "zone": "东柜", "action": "取样"},
+  {"service": "丁", "zone": "东柜", "action": "取样"},
+  {"service": "丙", "zone": "东柜", "action": "封存"},
+  {"service": "戊", "zone": "北柜", "action": "封存"},
+  {"service": "丁", "zone": "南柜", "action": "复检"},
+  {"service": "戊", "zone": "南柜", "action": "复检"}
+]

@@ -1,0 +1,9 @@
+{
+  "plate_id": "PL-BAD-MIX-01",
+  "label": "把甲乙标记与取样封存混刻的越权板（审版应拦下）",
+  "markers": ["甲", "乙"],
+  "combos": [
+    {"scope": "西柜", "operation": "取样"},
+    {"scope": "西柜", "operation": "封存"}
+  ]
+}

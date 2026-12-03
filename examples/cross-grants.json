@@ -1,0 +1,25 @@
+{
+  "revision": "plate-cross-v1",
+  "services": [
+    {"name": "丙", "owner": "丙工序组", "roles": ["bing-duty"]},
+    {"name": "丁", "owner": "丁交叉组", "roles": ["ding-duty"]},
+    {"name": "戊", "owner": "戊柜区组", "roles": ["wu-duty"]}
+  ],
+  "roles": [
+    {"name": "bing-duty", "includes": ["east-sample", "east-seal"], "permissions": []},
+    {"name": "ding-duty", "includes": ["east-sample", "east-seal", "north-seal", "south-recheck"], "permissions": []},
+    {"name": "wu-duty", "includes": ["north-seal", "south-recheck"], "permissions": []},
+    {"name": "east-sample", "includes": [], "permissions": [
+      {"scope": "东柜", "operation": "取样"}
+    ]},
+    {"name": "east-seal", "includes": [], "permissions": [
+      {"scope": "东柜", "operation": "封存"}
+    ]},
+    {"name": "north-seal", "includes": [], "permissions": [
+      {"scope": "北柜", "operation": "封存"}
+    ]},
+    {"name": "south-recheck", "includes": [], "permissions": [
+      {"scope": "南柜", "operation": "复检"}
+    ]}
+  ]
+}

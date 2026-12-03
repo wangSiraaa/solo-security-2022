@@ -1,0 +1,5 @@
+[
+  {"service": "甲", "zone": "西柜", "action": "取样"},
+  {"service": "甲", "zone": "西柜", "action": "封存"},
+  {"service": "乙", "zone": "西柜", "action": "取样"}
+]

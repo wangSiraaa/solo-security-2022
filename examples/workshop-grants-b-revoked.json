@@ -1,0 +1,19 @@
+{
+  "revision": "plate-workshop-b-revoked-v2",
+  "services": [
+    {"name": "甲", "owner": "甲班组", "roles": ["jia-duty"]},
+    {"name": "乙", "owner": "乙班组", "roles": ["yi-duty-revoked"]}
+  ],
+  "roles": [
+    {"name": "jia-duty", "includes": ["crew-duty-base", "jia-extra-seal"], "permissions": []},
+    {"name": "yi-duty-revoked", "includes": [], "permissions": []},
+    {"name": "crew-duty-base", "includes": ["west-sample"], "permissions": []},
+    {"name": "jia-extra-seal", "includes": ["west-seal"], "permissions": []},
+    {"name": "west-sample", "includes": [], "permissions": [
+      {"scope": "西柜", "operation": "取样"}
+    ]},
+    {"name": "west-seal", "includes": [], "permissions": [
+      {"scope": "西柜", "operation": "封存"}
+    ]}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "plate_id": "PL-BAD-CROSS-01",
+  "label": "交叉目录下的越权混刻板（丙戊 × 东/北封存）",
+  "markers": ["丙", "戊"],
+  "combos": [
+    {"scope": "东柜", "operation": "封存"},
+    {"scope": "北柜", "operation": "封存"}
+  ]
+}

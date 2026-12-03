@@ -1,0 +1,19 @@
+{
+  "revision": "plate-overflow-v1",
+  "services": [
+    {"name": "子", "owner": "子班组", "roles": ["zi-only-sample"]},
+    {"name": "丑", "owner": "丑班组", "roles": ["chou-only-seal"]},
+    {"name": "寅", "owner": "寅班组", "roles": ["yin-only-recheck"]}
+  ],
+  "roles": [
+    {"name": "zi-only-sample", "includes": [], "permissions": [
+      {"scope": "中柜", "operation": "取样"}
+    ]},
+    {"name": "chou-only-seal", "includes": [], "permissions": [
+      {"scope": "侧柜", "operation": "封存"}
+    ]},
+    {"name": "yin-only-recheck", "includes": [], "permissions": [
+      {"scope": "后柜", "operation": "复检"}
+    ]}
+  ]
+}
